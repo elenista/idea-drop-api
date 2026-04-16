@@ -18,7 +18,7 @@ connectDB();
 // CORS Config
 const allowedOrigins = [
   "http://localhost:3000",
-  "https://idea-drop-ui-sigma-lyart.vercel.app/",
+  "https://idea-drop-ui-sigma-lyart.vercel.app",
 ];
 
 app.use(
